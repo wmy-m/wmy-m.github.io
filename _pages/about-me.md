@@ -22,36 +22,36 @@ I also care deeply about sharing science with researchers and non-researchers al
 - Fluent in English and Chinese (Native speaker in both languages)    
 
 ## Education
-B.Sc. (Hons.) in Life Sciences, specialisation in Environmental Biology
-Minor in Geosciences 
+B.Sc. (Hons.) in Life Sciences, specialisation in Environmental Biology <br>
+Minor in Geosciences  <br>
 National University of Singapore, Singapore, 2018
 
-M.Sc. in Science
+M.Sc. in Science <br>
 National University of Singapore, Singapore, 2022
 
-Ph.D in Life Sciences
+Ph.D in Life Sciences <br>
 University of Basel, Switzerland, Present
 
 ## Research experience
-Research associate 
-With Assistant professor Dr. Anthony D. Medrano
+Research associate  <br>
+With Assistant professor Dr. Anthony D. Medrano <br>
 National University of Singapore, Singapore, 2023
 
-Research assistant 
-With Associate professor Dr. Frank E. Rheindt
+Research assistant  <br>
+With Associate professor Dr. Frank E. Rheindt <br>
 National University of Singapore, Singapore, 2019-2023
 
-Internship
-With Professor Dr. Jochen Wittbrodt & Dr. Omar Hammouda
+Internship <br>
+With Professor Dr. Jochen Wittbrodt & Dr. Omar Hammouda <br>
 Centre for Organismal Studies, Heidelberg University, Germany, 2018-2019
 
-Student research assistant 
-With Professor Dr. Rudolf Meier & Dr. Yuchen Ang
+Student research assistant  <br>
+With Professor Dr. Rudolf Meier & Dr. Yuchen Ang <br>
 National University of Singapore, Singapore, 2015-2018
 
 ## Workshops
-Participant
-Ancient DNA: A time machine to study evolution
+Participant <br>
+Ancient DNA: A time machine to study evolution <br>
 Valais, Switzerland, 2024
 
 ## Scholarships, prizes and grants

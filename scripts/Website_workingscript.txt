@@ -1,0 +1,10 @@
+# publish changes on GitHub
+git add .
+git commit -m "Update personal website"
+git push
+
+# load local server
+jekyll serve -l -H localhost
+
+# If local server didn’t close properly
+kill -9 $(lsof -ti tcp:4000)

@@ -27,7 +27,7 @@ Coverage of Irham et al. (2019), *Journal of Ornithology* <br>
 
 ## Training and capacity building
 
-**Genomics workshop:** Ran a workshop for researchers from the Philippines on next-generation sequencing, laboratory work and basic bioinformatics ([2022])
+**Genomics workshop:** Ran a workshop for researchers from the Philippines on next-generation sequencing, laboratory work and basic bioinformatics (2022)
 
 ## Science for conservation
 Commission member of IUCN SSC Asian songbird trade specialist group 
