@@ -1,6 +1,7 @@
 # publish changes on GitHub
+git status
 git add .
-git commit -m "Update personal website"
+git commit -m "Update metadata"
 git push
 
 # load local server
