@@ -17,6 +17,14 @@ Senior mentor for Special Programme in Science, National University of Singapore
 * Mentored undergraduates from different scientific disciplines to develop research questions and projects using the latest literature
 * Assisted with lectures and class activities to help students understand the material
 
+## Training and capacity building
+
+**Genomics workshop:** Ran a workshop for researchers from the Philippines on next-generation sequencing, laboratory work and basic bioinformatics (2022)
+
+**Bioinformatics consultant:** Collaborated with Dr. Zhang Weiwei and her group, Jiangxi Agricultural University (江西农业大学林学院), Nanjing, China
+* Trained Dr. Zhang during a visit to Singapore on whole-genome bioinformatics 
+* Taught her students relevant bioinformatics and evolution theories for their M.Sc. and Ph.D. projects
+
 ## Tutorial teaching
 
 National University of Singapore
