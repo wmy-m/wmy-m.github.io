@@ -17,18 +17,27 @@ I grew up in tropical Singapore, surrounded by biodiversity, and seen the biodiv
 <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
 
   <div style="text-align: center;">
-    <img src="/images/IMG_9200.JPG"
-         style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;">
+    <a href="/research/">
+      <img src="/images/IMG_9200.JPG" alt="Research"
+           style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;"><br>
+      Research
+    </a>
   </div>
 
   <div style="text-align: center;">
-    <img src="/images/Shama.png"
-         style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;">
+    <a href="/publications/">
+      <img src="/images/Shama.png" alt="Publications"
+           style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;"><br>
+      Publications
+    </a>
   </div>
 
   <div style="text-align: center;">
-    <img src="/images/gull.jpg"
-         style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;">
+    <a href="/outreach/">
+      <img src="/images/gull.jpg" alt="Outreach"
+           style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover;"><br>
+      Outreach
+    </a>
   </div>
 
 </div>
